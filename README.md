@@ -1,3 +1,5 @@
+
+
 ###Prevel Library
 
 It's a lightweight (approximately 5 Kb) JavaScript library with strong functionality. 
@@ -36,7 +38,7 @@ __Full version__ for developers: [Prevel-full.js](/chernikovalexey/Prevel/blob/m
 
 __Minified version__ for production: [Prevel-min.js](/chernikovalexey/Prevel/blob/master/prevel-min.js)
 
-__Extensions__ if the basic functionality seems meager to you: [Extensions](/chernikovalexey/Prevel/blob/master/Extensions)
+__Extensions__ if the basic functionality seems meager to you: [Extensions](/chernikovalexey/Prevel/tree/master/Extensions)
 
 ---
 
